@@ -5,9 +5,46 @@ const cartSlice = createSlice({
   initialState: {
     cart: [],
   },
-  reducers: {},
+  reducers: {
+    addToCart(state, action) {
+      const{ product, quantity } = action.payload;
+      const existingItem = state.cart.find((item) => item.product.id === product.id);
+    
+      if(existingItem) {
+        existingItem.quantity += quantity;
+      } else {
+        state.cart.push({ product, quantity });
+      }
+    },
+    removeFromCart(state, action) {
+      const productId = action.payload;
+      state.cart = state.cart.filter((item) => item.product.id !== productId);
+    },
+    updateCartItem(state, action) {
+      const { productId, quantity } = action.payload;
+      const existingItem = state.cart.find((item) => item.product.id === productId);
+      
+      if (existingItem) {
+        existingItem.quantity = quantity;
+      }
+    },
+     clearCart(state) {
+      state.cart = [];
+     }
+  },
+  updateCartItem(state, action) {
+    //const { productId, quantity } = action.payload;
+    const Item = state.cart.find((item) => item.product.id === action.payload.id);
+    if (Item) {
+      Item.quantity = action.payload.quantity;
+    }
+    },
+    //clear cart
+      clearCart(state) {
+      state.cart = [];
+     }
 });
 
-export const {} = cartSlice.actions;
+export const {addToCart, removeFromCart, updateCartItem, clearCart } = cartSlice.actions;
 
 export default cartSlice.reducer;

@@ -1,9 +1,9 @@
 import { configureStore } from "@reduxjs/toolkit";
-import authReducer from "./slices/authSlice";
-import popupReducer from "./slices/popupSlice";
-import cartReducer from "./slices/cartSlice";
-import productReducer from "./slices/productSlice";
-import orderReducer from "./slices/orderSlice";
+import authReducer from "./slices/authSlice.js";
+import popupReducer from "./slices/popupSlice.js";
+import cartReducer from "./slices/cartSlice.js";
+import productReducer from "./slices/productSlice.js";
+import orderReducer from "./slices/orderSlice.js";
 
 export const store = configureStore({
   reducer: {

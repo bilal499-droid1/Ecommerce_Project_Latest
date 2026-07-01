@@ -1,27 +1,27 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { ThemeProvider } from "./contexts/ThemeContext";
+import { ThemeProvider } from "./contexts/ThemeContext.jsx";
 import { ToastContainer } from "react-toastify";
 
 // Layout Components
-import Navbar from "./components/Layout/Navbar";
-import Sidebar from "./components/Layout/Sidebar";
-import SearchOverlay from "./components/Layout/SearchOverlay";
-import CartSidebar from "./components/Layout/CartSidebar";
-import ProfilePanel from "./components/Layout/ProfilePanel";
-import LoginModal from "./components/Layout/LoginModal";
-import Footer from "./components/Layout/Footer";
+import Navbar from "./components/Layout/Navbar.jsx";
+import Sidebar from "./components/Layout/Sidebar.jsx";
+import SearchOverlay from "./components/Layout/SearchOverlay.jsx";
+import CartSidebar from "./components/Layout/CartSidebar.jsx";
+import ProfilePanel from "./components/Layout/ProfilePanel.jsx";
+import LoginModal from "./components/Layout/LoginModal.jsx";
+import Footer from "./components/Layout/Footer.jsx";
 
 // Pages
-import Index from "./pages/Home";
-import Products from "./pages/Products";
-import ProductDetail from "./pages/ProductDetail";
-import Cart from "./pages/Cart";
-import Orders from "./pages/Orders";
-import Payment from "./pages/Payment";
-import About from "./pages/About";
-import FAQ from "./pages/FAQ";
-import Contact from "./pages/Contact";
-import NotFound from "./pages/NotFound";
+import Index from "./pages/Home.jsx";
+import Products from "./pages/Products.jsx";
+import ProductDetail from "./pages/ProductDetail.jsx";
+import Cart from "./pages/Cart.jsx";
+import Orders from "./pages/Orders.jsx";
+import Payment from "./pages/Payment.jsx";
+import About from "./pages/About.jsx";
+import FAQ from "./pages/FAQ.jsx";
+import Contact from "./pages/Contact.jsx";
+import NotFound from "./pages/NotFound.jsx";
 
 const App = () => {
   return (
